@@ -2,6 +2,7 @@
 layout: page
 title: Who verify the verifier?
 permalink: /writings/who-verify-the-verifier/
+nav_exclude: true
 ---
 
 <small style="color: grey; font-style: italic">Presented at CS846 @ December 1, 2026, UWaterloo</small>
